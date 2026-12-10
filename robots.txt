@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-b-t28-calculadora-de-precios.pages.dev/sitemap.xml
